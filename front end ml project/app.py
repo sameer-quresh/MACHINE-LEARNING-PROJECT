@@ -1,6 +1,8 @@
 from flask import Flask, render_template, request, jsonify
 # import random
 import pickle
+import utils.transport
+import utils.session
 app = Flask(__name__)
 model = pickle.load(open('model_pickle','rb'))
 @app.route('/')
